@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meal System · Hain Särg</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://hainsarg.eu/meal.html">
+<meta name="description" content="Meal System: a repeatable eating system Hain Särg built with Claude. Fixed breakfast, one batch-cooked dish for lunch and dinner, recipes in whole Tesco packs, and a linked shopping list.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#f5f5f7;-webkit-font-smoothing:antialiased}
+a{color:#0066cc}a:hover{color:#004c99}
+.card{background:#fff;border-radius:28px;padding:28px;box-sizing:border-box}
+.ic{width:52px;height:52px;border-radius:14px;flex:none;display:flex;align-items:center;justify-content:center;color:#fff}
+.ic svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #ececf0;font-size:15px}
+.row:last-child{border-bottom:0}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:15px}
+.t th,.t td{padding:9px 0;border-bottom:1px solid #ececf0;text-align:left;font-weight:400;color:#1d1d1f}
+.t thead th{font-size:12px;font-weight:600;color:#6e6e73;text-transform:uppercase;letter-spacing:.04em;padding-top:0}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
+.t .n{text-align:right;font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<div style="font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display',Inter,system-ui,sans-serif;color:#1d1d1f;background:#f5f5f7;min-height:100vh">
+<div style="max-width:1080px;margin:0 auto;padding:88px 24px 112px;box-sizing:border-box;display:flex;flex-direction:column;gap:112px">
+
+<section style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px">
+<p style="margin:0;font-size:17px;font-weight:600;color:#0066cc"><a href="index.html#build" style="color:#0066cc;text-decoration:none">← Hain Särg · portfolio</a></p>
+<h1 style="margin:0;font-size:clamp(48px,8vw,88px);line-height:1.02;letter-spacing:-.035em;font-weight:700">Meal System.</h1>
+<p style="margin:0;max-width:620px;font-size:clamp(19px,2.4vw,24px);line-height:1.35;color:#6e6e73;font-weight:500">Not a meal plan: a system I can repeat. Same breakfast every day, one recipe for lunch and dinner, cook once every two days. Built with Claude.</p>
+</section>
+
+<!-- BREAKFAST -->
+<section style="display:flex;flex-direction:column;gap:28px">
+<div><p style="margin:0 0 8px;font-size:17px;font-weight:600;color:#0066cc">Every day</p><h2 style="margin:0;font-size:clamp(34px,4.5vw,48px);letter-spacing:-.025em;line-height:1.08;font-weight:700">Breakfast never changes.</h2></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">
+<div class="card" style="display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;align-items:center;gap:16px"><div class="ic" style="background:#007aff;color:#fff"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16V9H4z"/><path d="M5.5 9h13l-1.3 9.3a2 2 0 0 1-2 1.7H8.8a2 2 0 0 1-2-1.7z"/></svg></div><div><div style="font-size:13px;font-weight:600;color:#6e6e73;letter-spacing:.04em">1 · BEFORE THE GYM</div><div style="font-size:22px;font-weight:700">Cottage cheese</div></div></div>
+<div style="font-size:15px;color:#6e6e73">1 tub · 200 g Tesco cottage cheese</div>
+<div style="margin-top:auto;display:flex;gap:20px;font-size:15px"><span><b style="font-size:22px">184</b> kcal</span><span><b style="font-size:22px">24 g</b> protein</span></div>
+</div>
+<div class="card" style="display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;align-items:center;gap:16px"><div class="ic" style="background:#ff9500;color:#fff"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3.6 0 6.5 5.3 6.5 9.8a6.5 6.5 0 0 1-13 0C5.5 8.3 8.4 3 12 3z"/></svg></div><div><div style="font-size:13px;font-weight:600;color:#6e6e73;letter-spacing:.04em">2 · AFTER THE GYM</div><div style="font-size:22px;font-weight:700">10 whole eggs</div></div></div>
+<div style="font-size:15px;color:#6e6e73">Boiled until firm, no added fat</div>
+<div style="margin-top:auto;display:flex;gap:20px;font-size:15px"><span><b style="font-size:22px">720</b> kcal</span><span><b style="font-size:22px">63 g</b> protein</span></div>
+</div>
+</div>
+<div class="card" style="background:#1d1d1f;color:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;padding:28px 32px">
+<div><div style="font-size:13px;font-weight:600;color:#a1a1a6;letter-spacing:.04em">BREAKFAST TOTAL</div><div style="font-size:22px;font-weight:700;margin-top:4px">Cottage cheese + eggs</div><div style="font-size:15px;color:#a1a1a6;margin-top:6px">184 + 720 kcal · 24 + 63 g protein</div></div>
+<div style="display:flex;gap:28px;align-items:baseline"><span style="font-size:15px"><b style="font-size:40px;letter-spacing:-.02em">904</b> kcal</span><span style="font-size:15px"><b style="font-size:40px;letter-spacing:-.02em">87 g</b> protein</span></div>
+</div>
+
+</section>
+
+<!-- MEALS -->
+<section style="display:flex;flex-direction:column;gap:28px">
+<div><p style="margin:0 0 8px;font-size:17px;font-weight:600;color:#0066cc">Lunch &amp; dinner</p><h2 style="margin:0;font-size:clamp(34px,4.5vw,48px);letter-spacing:-.025em;line-height:1.08;font-weight:700">Pick one. Eat it twice.</h2></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px">
+<div class="card" style="display:flex;flex-direction:column;gap:14px;padding:24px"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><div class="ic" style="background:#ff3b30"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5c4-1.5 10 0 12 4s-1 9-6 10-10-1-10.5-5S4 6 7 5z"/><circle cx="9.5" cy="10.5" r="1.8"/></svg></div><span style="font-size:18px;color:#86868b" aria-hidden="true">+</span><div style="display:flex;align-items:center;gap:4px"><div class="ic" style="background:#ffcc00;color:#1d1d1f;width:32px;height:32px;border-radius:9px"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:18px;height:18px"><path d="M5 5.5c.5 7.5 6 12.5 14 12.5"/><path d="M5 5.5c2.5 5 7 8 13.5 8.5"/><path d="M5 5.5 4 4"/></svg></div><span style="font-size:13px;font-weight:600;color:#1d1d1f">×2</span></div><span style="font-size:12px;color:#6e6e73">or</span><div style="display:flex;align-items:center;gap:4px"><div class="ic" style="background:#34c759;color:#fff;width:32px;height:32px;border-radius:9px"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:18px;height:18px"><path d="M12 3c3 0 4.5 3 5.5 6.5s2 5-.3 8.4a6.4 6.4 0 0 1-10.4 0C4.5 14.5 5.5 13 6.5 9.5S9 3 12 3z"/><circle cx="12" cy="15" r="2.6"/></svg></div><span style="font-size:13px;font-weight:600;color:#1d1d1f">×1</span></div></div><div style="font-size:19px;font-weight:700;line-height:1.2">Beef &amp; buckwheat</div><div style="font-size:14px;color:#6e6e73">577 kcal · 38 g / box</div><div style="margin-top:auto;padding-top:10px;border-top:1px solid #ececf0;font-size:14px">Day: <b>~2,270 kcal</b></div></div>
+<div class="card" style="display:flex;flex-direction:column;gap:14px;padding:24px"><div class="ic" style="background:#ff9500"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M8 8l1.5-4M12 8V4M16 8l-1.5-4"/></svg></div><div style="font-size:19px;font-weight:700;line-height:1.2">Chicken penne</div><div style="font-size:14px;color:#6e6e73">648 kcal · 73 g / box</div><div style="margin-top:auto;padding-top:10px;border-top:1px solid #ececf0;font-size:14px">Day: <b>2,200 kcal</b></div></div>
+<div class="card" style="display:flex;flex-direction:column;gap:14px;padding:24px"><div class="ic" style="background:#af52de"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="8" cy="9" rx="4" ry="3"/><ellipse cx="16" cy="9.5" rx="4" ry="3"/><ellipse cx="12" cy="16" rx="4" ry="3"/></svg></div><div style="font-size:19px;font-weight:700;line-height:1.2">Chicken gnocchi</div><div style="font-size:14px;color:#6e6e73">793 kcal · 43 g / box</div><div style="margin-top:auto;padding-top:10px;border-top:1px solid #ececf0;font-size:14px">Day: <b>2,490 kcal</b></div></div>
+<div class="card" style="display:flex;flex-direction:column;gap:14px;padding:24px"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><div class="ic" style="background:#ff2d55"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12c3-4 7-5.5 10.5-5.5 3 0 5 2.5 6 5.5-1 3-3 5.5-6 5.5-3.5 0-7.5-1.5-10.5-5.5z"/><path d="M3.5 12 2 8.5M3.5 12 2 15.5"/><circle cx="16" cy="11" r=".8"/></svg></div><span style="font-size:18px;color:#86868b" aria-hidden="true">+</span><div style="display:flex;align-items:center;gap:4px"><div class="ic" style="background:#ffcc00;color:#1d1d1f;width:32px;height:32px;border-radius:9px"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:18px;height:18px"><path d="M5 5.5c.5 7.5 6 12.5 14 12.5"/><path d="M5 5.5c2.5 5 7 8 13.5 8.5"/><path d="M5 5.5 4 4"/></svg></div><span style="font-size:13px;font-weight:600;color:#1d1d1f">×1</span></div></div><div style="font-size:19px;font-weight:700;line-height:1.2">Salmon &amp; potatoes</div><div style="font-size:14px;color:#6e6e73">615 kcal · 34 g / box</div><div style="margin-top:auto;padding-top:10px;border-top:1px solid #ececf0;font-size:14px">Day: <b>2,240 kcal</b></div></div>
+<div class="card" style="display:flex;flex-direction:column;gap:14px;padding:24px"><div class="ic" style="background:#30b0c7"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M6.5 12c0-2.5 2.5-4 5.5-4s5.5 1.5 5.5 4"/></svg></div><div style="font-size:19px;font-weight:700;line-height:1.2">Chicken &amp; rice</div><div style="font-size:14px;color:#6e6e73">704 kcal · 51 g / box</div><div style="margin-top:auto;padding-top:10px;border-top:1px solid #ececf0;font-size:14px">Day: <b>2,310 kcal</b></div></div>
+</div>
+<p style="margin:0;font-size:14px;color:#6e6e73">Day total = breakfast 904 + two boxes + the fruit shown on the card. No fruit icon = no fruit that day. Gnocchi runs ~240 over: keep it to once a week.</p>
+</section>
+
+<!-- RECIPES -->
+<section style="display:flex;flex-direction:column;gap:28px">
+<div><p style="margin:0 0 8px;font-size:17px;font-weight:600;color:#0066cc">Recipes</p><h2 style="margin:0;font-size:clamp(34px,4.5vw,48px);letter-spacing:-.025em;line-height:1.08;font-weight:700">One cook. Four boxes. Two days.<br><span style="color:#86868b">Measured in Tesco packs, not grams.</span></h2></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px">
+<div class="card"><div style="display:flex;align-items:center;gap:14px;margin-bottom:14px"><div class="ic" style="background:#ff3b30;width:44px;height:44px;border-radius:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5c4-1.5 10 0 12 4s-1 9-6 10-10-1-10.5-5S4 6 7 5z"/><circle cx="9.5" cy="10.5" r="1.8"/></svg></div><div><h3 style="margin:0;font-size:20px">Beef &amp; buckwheat</h3><div style="font-size:13px;color:#6e6e73;margin-top:2px">577 kcal · 38 g per box</div></div></div>
+<div class="row"><span>Minced beef</span><b>1 pack · 500 g</b></div><div class="row"><span>Buckwheat</span><b>½ pack · 250 g</b></div><div class="row"><span>Onions</span><b>4</b></div><div class="row"><span>Bell peppers</span><b>4</b></div><div class="row"><span>Tomatoes</span><b>6</b></div><div class="row"><span>Water</span><b>500 ml</b></div>
+<p style="margin:14px 0 0;font-size:14px;line-height:1.5;color:#6e6e73">Simmer buckwheat in the water 12–15 min. Fry onions and peppers, brown the beef to 71°C, add chopped tomatoes, simmer 10 min.</p></div>
+<div class="card"><div style="display:flex;align-items:center;gap:14px;margin-bottom:14px"><div class="ic" style="background:#ff9500;width:44px;height:44px;border-radius:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M8 8l1.5-4M12 8V4M16 8l-1.5-4"/></svg></div><div><h3 style="margin:0;font-size:20px">Chicken penne</h3><div style="font-size:13px;color:#6e6e73;margin-top:2px">648 kcal · 73 g per box</div></div></div>
+<div class="row"><span>Chicken breast</span><b>2 packs · 1 kg</b></div><div class="row"><span>Penne</span><b>½ pack · 250 g</b></div><div class="row"><span>Passata</span><b>1 jar · 700 g</b></div><div class="row"><span>Mozzarella</span><b>1 pack · 125 g</b></div><div class="row"><span>Bell peppers · onion</span><b>2 · 1</b></div><div class="row"><span>Paprika</span><b>1 tsp</b></div>
+<p style="margin:14px 0 0;font-size:14px;line-height:1.5;color:#6e6e73">Cook penne. Fry peppers and onion, add diced chicken and passata, simmer to 74°C. Toss with penne, top with torn mozzarella.</p></div>
+<div class="card"><div style="display:flex;align-items:center;gap:14px;margin-bottom:14px"><div class="ic" style="background:#af52de;width:44px;height:44px;border-radius:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="8" cy="9" rx="4" ry="3"/><ellipse cx="16" cy="9.5" rx="4" ry="3"/><ellipse cx="12" cy="16" rx="4" ry="3"/></svg></div><div><h3 style="margin:0;font-size:20px">Chicken gnocchi</h3><div style="font-size:13px;color:#6e6e73;margin-top:2px">793 kcal · 43 g per box</div></div></div>
+<div class="row"><span>Chicken breast</span><b>1 pack · 500 g</b></div><div class="row"><span>Gnocchi</span><b>2 packs · 1 kg</b></div><div class="row"><span>Tomato pesto</span><b>1 jar · 190 g</b></div><div class="row"><span>Cooking cream</span><b>1 carton · 200 ml</b></div><div class="row"><span>Onions</span><b>2</b></div><div class="row"><span>Paprika</span><b>1 tsp</b></div>
+<p style="margin:14px 0 0;font-size:14px;line-height:1.5;color:#6e6e73">Fry onions, add diced chicken and paprika, cook to 74°C. Boil gnocchi, drain, stir everything together with the pesto and cream.</p></div>
+<div class="card"><div style="display:flex;align-items:center;gap:14px;margin-bottom:14px"><div class="ic" style="background:#ff2d55;width:44px;height:44px;border-radius:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12c3-4 7-5.5 10.5-5.5 3 0 5 2.5 6 5.5-1 3-3 5.5-6 5.5-3.5 0-7.5-1.5-10.5-5.5z"/><path d="M3.5 12 2 8.5M3.5 12 2 15.5"/><circle cx="16" cy="11" r=".8"/></svg></div><div><h3 style="margin:0;font-size:20px">Salmon &amp; potatoes</h3><div style="font-size:13px;color:#6e6e73;margin-top:2px">615 kcal · 34 g per box</div></div></div>
+<div class="row"><span>Salmon fillets</span><b>2 packs · 4 × 125 g</b></div><div class="row"><span>Potatoes</span><b>1.2 kg · ~8 medium</b></div><div class="row"><span>Carrots</span><b>1 kg · ~8 medium</b></div><div class="row"><span>Extra virgin olive oil</span><b>2 tsp</b></div><div class="row"><span>Paprika · salt</span><b>1 tsp · ½ tsp</b></div>
+<p style="margin:14px 0 0;font-size:14px;line-height:1.5;color:#6e6e73">Roast potatoes and carrots in 2 cm chunks with oil, salt, paprika at 200°C for 25 min. Add salmon, 12–16 min more, to 63°C.</p></div>
+<div class="card"><div style="display:flex;align-items:center;gap:14px;margin-bottom:14px"><div class="ic" style="background:#30b0c7;width:44px;height:44px;border-radius:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M6.5 12c0-2.5 2.5-4 5.5-4s5.5 1.5 5.5 4"/></svg></div><div><h3 style="margin:0;font-size:20px">Chicken &amp; rice</h3><div style="font-size:13px;color:#6e6e73;margin-top:2px">704 kcal · 51 g per box</div></div></div>
+<div class="row"><span>Drumsticks, skin on</span><b>2 packs · 1.2 kg</b></div><div class="row"><span>Long-grain rice</span><b>⅕ bag · 200 g</b></div><div class="row"><span>Frozen corn</span><b>1 pack · 450 g</b></div><div class="row"><span>Frozen peas</span><b>1 pack · 450 g</b></div><div class="row"><span>Paprika · salt</span><b>2 tsp · ½ tsp</b></div>
+<p style="margin:14px 0 0;font-size:14px;line-height:1.5;color:#6e6e73">Roast seasoned drumsticks skin-up at 200°C for 35–40 min, to 74°C, until crispy. Cook rice; stir in corn and peas for the last 4 min. Cool rice within an hour.</p></div>
+</div>
+<p style="margin:0;font-size:14px;color:#6e6e73">Fridge all four boxes within 2 hours of cooking and eat within 2 days.</p>
+</section>
+
+<!-- SHOPPING -->
+<section style="display:flex;flex-direction:column;gap:28px">
+<div><p style="margin:0 0 8px;font-size:17px;font-weight:600;color:#0066cc">Tesco Hungary</p><h2 style="margin:0;font-size:clamp(34px,4.5vw,48px);letter-spacing:-.025em;line-height:1.08;font-weight:700">Shopping list.<br><span style="color:#86868b">Every item links to its Tesco page.</span></h2></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px">
+<div class="card"><div style="display:flex;align-items:center;gap:14px;margin-bottom:12px"><div class="ic" style="background:#007aff;width:40px;height:40px;border-radius:11px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3.6 0 6.5 5.3 6.5 9.8a6.5 6.5 0 0 1-13 0C5.5 8.3 8.4 3 12 3z"/></svg></div><h3 style="margin:0;font-size:19px">Daily basics</h3></div>
+<table class="t"><thead><tr><th scope="col" style="width:54%">Item</th><th scope="col" style="width:16%">Pack</th><th scope="col" style="width:30%">For</th></tr></thead><tbody>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/220179065" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Tesco szemcsés sajt (cottage)</a></div></th><td>200 g</td><td style="color:#6e6e73">Every day</td></tr>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/220316184" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Tesco tojás M</a></div></th><td>30 db</td><td style="color:#6e6e73">Every day</td></tr>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/205406742" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Banán lédig</a></div></th><td>loose</td><td style="color:#6e6e73">Fruit</td></tr>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/120713155" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Tesco Finest avokádó</a></div></th><td>1 pc</td><td style="color:#6e6e73">Fruit</td></tr>
+</tbody></table></div>
+<div class="card"><div style="display:flex;align-items:center;gap:14px;margin-bottom:12px"><div class="ic" style="background:#ff3b30;width:40px;height:40px;border-radius:11px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5c4-1.5 10 0 12 4s-1 9-6 10-10-1-10.5-5S4 6 7 5z"/><circle cx="9.5" cy="10.5" r="1.8"/></svg></div><h3 style="margin:0;font-size:19px">Protein</h3></div>
+<table class="t"><thead><tr><th scope="col" style="width:54%">Item</th><th scope="col" style="width:16%">Pack</th><th scope="col" style="width:30%">For</th></tr></thead><tbody>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/208498492" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Tesco darált marhahús</a></div></th><td>500 g</td><td style="color:#6e6e73">Beef</td></tr>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/120841550" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Tesco csirke mellfilé</a></div></th><td>500 g</td><td style="color:#6e6e73">Penne, gnocchi</td></tr>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/120841481" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Tesco csirke alsócomb</a></div></th><td>600 g</td><td style="color:#6e6e73">Rice</td></tr>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/111272914" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">SeaFood Hungary norvég lazacfilé</a></div></th><td>2 × 125 g</td><td style="color:#6e6e73">Salmon</td></tr>
+</tbody></table></div>
+<div class="card"><div style="display:flex;align-items:center;gap:14px;margin-bottom:12px"><div class="ic" style="background:#ff9500;width:40px;height:40px;border-radius:11px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M6.5 12c0-2.5 2.5-4 5.5-4s5.5 1.5 5.5 4"/></svg></div><h3 style="margin:0;font-size:19px">Carbs</h3></div>
+<table class="t"><thead><tr><th scope="col" style="width:54%">Item</th><th scope="col" style="width:16%">Pack</th><th scope="col" style="width:30%">For</th></tr></thead><tbody>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/100501316" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Tesco hántolt hajdina</a></div></th><td>500 g</td><td style="color:#6e6e73">Beef</td></tr>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/100267965" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Tesco Penne</a></div></th><td>500 g</td><td style="color:#6e6e73">Penne</td></tr>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/220280091" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Tesco burgonyás gnocchi</a></div></th><td>500 g</td><td style="color:#6e6e73">Gnocchi</td></tr>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/100501436" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Tesco hosszú szemű rizs</a></div></th><td>1 kg</td><td style="color:#6e6e73">Rice</td></tr>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/206078894" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Piros burgonya lédig</a></div></th><td>loose</td><td style="color:#6e6e73">Salmon</td></tr>
+</tbody></table></div>
+<div class="card"><div style="display:flex;align-items:center;gap:14px;margin-bottom:12px"><div class="ic" style="background:#34c759;width:40px;height:40px;border-radius:11px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-5 0-8-4-8-8 0-5 4-9 8-9s8 4 8 9c0 4-3 8-8 8z"/><path d="M12 4v17"/></svg></div><h3 style="margin:0;font-size:19px">Veg &amp; sauces</h3></div>
+<table class="t"><thead><tr><th scope="col" style="width:54%">Item</th><th scope="col" style="width:16%">Pack</th><th scope="col" style="width:30%">For</th></tr></thead><tbody>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/206481922" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Vöröshagyma lédig</a></div></th><td>loose</td><td style="color:#6e6e73">Beef, penne, gnocchi</td></tr>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/120278928" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Kaliforniai piros paprika</a></div></th><td>loose</td><td style="color:#6e6e73">Beef, penne</td></tr>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/203274480" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Fürtös paradicsom</a></div></th><td>loose</td><td style="color:#6e6e73">Beef</td></tr>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/203258701" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Sárgarépa lédig</a></div></th><td>loose</td><td style="color:#6e6e73">Salmon</td></tr>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/100579699" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Fagyasztott csemegekukorica</a></div></th><td>450 g</td><td style="color:#6e6e73">Rice</td></tr>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/100579741" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Fagyasztott zöldborsó</a></div></th><td>450 g</td><td style="color:#6e6e73">Rice</td></tr>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/100743432" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Tesco passzírozott paradicsom</a></div></th><td>700 g</td><td style="color:#6e6e73">Penne</td></tr>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/100242291" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Tesco Finest paradicsomos pesto</a></div></th><td>190 g</td><td style="color:#6e6e73">Gnocchi</td></tr>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/220024684" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Tesco mozzarella</a></div></th><td>125 g</td><td style="color:#6e6e73">Penne</td></tr>
+<tr><th scope="row"><div style="display:flex;align-items:center;gap:12px"><a href="https://bevasarlas.tesco.hu/shop/hu-HU/products/120579814" target="_blank" rel="noopener" style="color:#0066cc;text-decoration:none">Meggle laktózmentes főzőtejszín</a></div></th><td>200 ml</td><td style="color:#6e6e73">Gnocchi</td></tr>
+</tbody></table></div>
+</div>
+<p style="margin:0;font-size:14px;color:#6e6e73">A week of breakfasts: 7 cottage cheese tubs, 70 eggs (two 30-packs + one 10-pack). Bananas and avocado only for beef and salmon days. Ask Claude to fill the Tesco basket from this list for the batches you plan to cook.</p>
+</section>
+
+<footer style="border-top:1px solid #d2d2d7;padding-top:22px;font-size:12px;line-height:1.6;color:#6e6e73">
+<p style="margin:0">Calories are estimates (egg 50 g, banana 118 g peeled, avocado 140 g flesh). Not medical or nutrition advice. <a href="index.html#build">Back to the portfolio</a></p>
+</footer>
+
+</div>
+</div>
+</body>
+</html>

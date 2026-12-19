@@ -1,0 +1,59 @@
+# Hain Särg
+
+Website: https://hainsarg.eu/ · Profile and FAQ: https://hainsarg.eu/about.html
+
+> In his words: "I find the right people and get them to yes: customers, hires and partners. Then I build the AI tools to do it faster."
+> Zero-to-one builder: takes on things that haven't been done before, tries fast, finds what works and turns it into a system others can run. Operator and team leader who builds with AI. Open to merit-based pay: pay on results. From Estonia, based in Europe. Estonian (native), English (fluent), Hungarian (basic).
+
+## Firsts
+- First to use Estonia's company registry to find and recruit students: when he ran out of leads, he looked up students who already ran their own business and called them. He found three students that way.
+- Went to Hungary and opened a new market for Southwestern Advantage student recruiting, paving the way for later recruiters.
+- First on the Nublu team (G4S smoke alarms) to sell only door to door. From his own daily log, October 2019, same product: 3.8 sales a day in shopping malls vs 10.2 at the doors. Door-only from November 2019 to March 2020: 12–14 sales a day, best day 23, top 3 on the team. Others on the team followed: some still sold best in malls, but for many sellers door to door proved better.
+- First in Southwestern Advantage's 170-year history (founded 1855) to run a team in Alaska three summers in a row, thanks to a network of host families and affordable rental cars.
+
+## Work ethic: one year at 20
+- At 20, selling Nublu (G4S smoke alarms) door to door: top 3 on the team after five months. In the same year he finished two years of high school in one at an adult high school (graduated at 21) and trained 3–4 times a week, putting on 7 kg of muscle. His daily sales log from June 2019 to October 2020 records 1,712 hours of selling.
+
+## Values
+- Speed: give me the goal and I find the way; independent once the mission is clear. When a first-year seller's car broke down mid-summer, by the next day the seller had a new car, bought and signed; it happened again the following summer and he did the same.
+- Respect: walked away from a gym takeover I wanted because of how the previous operators were treated.
+- Straight talk, with care: says what he thinks, kindly, and welcomes blunt feedback.
+- Non-negotiable: exercises every day; the one thing he won't give up for a career. Everything else is open to discussion, including relocation.
+- Paid on results: commission-only at Southwestern Advantage for five summers; wants to be measured by outcomes.
+
+## Lead
+- Team leader in Alaska for three summers: team revenue $138K (2023, 5 people), $209K (2024, 7), $172K (2025, 6), $519K in team sales in total. First-year sellers reached the incentive trip at about twice the company average. Top Team award within his base at Southwestern Advantage (2023; a base award, not company-wide). Impact Award for mentoring (2023–2025).
+- Campus recruiter since 2022: 220+ first interviews and about 60 follow-up and final interviews in Estonia, Hungary and internationally; 120 first interviews in the 2024/25 season.
+- Operations: built a network of host families in Alaska to house his teams for three summers; found affordable rental cars and replaced a seller's broken-down car within a day (bought and signed); handled freight and supplies for the teams.
+
+## Sell
+### Direct sales
+- Nublu / Southwestern Ventures, Tallinn (2019–2020): sold G4S smoke alarms through Southwestern Ventures, the middleman for G4S; 1,000+ sales and 5,254 demos in 1,712 hours; 10.2 sales a day at the doors against 3.8 in shopping malls for the same product; best day 23. COVID stopped his selling for a while; afterwards he went back to selling door to door (photos from June 2020 in a face shield).
+- Southwestern Advantage, field sales in the US (summers 2022–2026, commission only). The site shows a background of 483 tiny selfies with families he sold to, 2022–2026. Results: $87,580 in 12 weeks in 2024, top 10% of 1,035 sellers. Sales grew from $26,068 (2022) to $52,649 (2023, +102%) to $87,580 (2024, +66%); $68,618 in 2025 while leading a team. Top Experienced Award, President's Club, Growth Award (2024).
+- Kevadkoputus (5 years): one-day door-to-door fundraising for SOS Children's Villages Estonia every spring; in 2022, his first year, 52 donors in one day (the most of all 117 participants) and €766 raised (third of 72 first-year students).
+- Also sold Luminor pension funds and Home3 television services.
+
+### Government deals and lobbying
+- PowerUP Energy Technologies, Tallinn (2022–2023): B2B sales and lobbying for hydrogen backup generators; lobbied and met government officials to make the case for backup power; helped steer the NATO Energy Security Centre of Excellence order through (the centre field-tested PowerUP's generators in 2023); a defence-industry fair in Estonia and a trade fair in Sweden; presented on stage at TalTech.
+
+### Booking meetings (75 meetings by cold call and email)
+- Productinfo24, Tallinn (2021–2022): B2B software for food and consumer-goods suppliers. Booked 27 software demos by cold calling (Estonia, Lithuania, Finland); later called through 114 qualified companies for its price-monitoring reports.
+- Eesti Metsamajandajate Selts (Estonian forest owners' association, 400+ members), 2022: booked 48 free on-site forest consultations by cold calling private forest owners, then invited them to join.
+
+### Presenting
+- Presented PowerUP on stage at TalTech; represented it at a defence-industry fair in Estonia and a trade fair in Sweden.
+- Guest lecturer at Budapest Business University (BGE); organised a scholarship pitch (17 candidates), a training day (26 people) and Startup Day setup logistics (3,000+ attendees).
+
+## Build
+- LinkedIn Content Studio: an AI system in Notion that turns real work into sourced post ideas and drafts for approval, with confidentiality flags. His LinkedIn had 92,076 impressions from December 2025 to December 2026, up 18% on the prior 12 months.
+- Meal System: a repeatable eating system built with Claude instead of a day-by-day meal plan: fixed breakfast, one batch-cooked dish for lunch and dinner (one cook, four boxes, two days), recipes measured in whole Tesco packs, and a shopping list linked to Tesco product pages. Saves about 4.5 hours a week of shopping trips (ordered online from the linked list instead of three store runs a week). Public version: meal.html
+- Gym Lead Lab (founder, 2026, ongoing): member acquisition for gyms, priced on results. Research (388-source competitor study, pricing study), waitlist site, pitch deck and gym map so far. Ongoing. https://gymleadlab.eu
+
+## Education
+- MSc Marketing Management, Budapest Business University (BGE), to 2027.
+- BSc, Estonian Business School (EBS), 2020–2025.
+- Co-authored paper on LinkedIn, ESD Conference Proceedings, 2026.
+
+## Contact
+- LinkedIn: https://www.linkedin.com/in/hain-s%C3%A4rg/
+- Book a 15-minute call: https://calendar.google.com/calendar/appointments/schedules/AcZssZ2iPp1fPHte90Xb-Nz9QLS_embHkGckCNi7suOZLlF20Fsg_YhO8lh2vAaoGCkLjhE0U7kTKeIC
