@@ -46,7 +46,7 @@ Website: https://hainsarg.eu/ · Profile and FAQ: https://hainsarg.eu/about.html
 ## Build
 - LinkedIn Content Studio: an AI system in Notion that turns real work into sourced post ideas and drafts for approval, with confidentiality flags. His LinkedIn had 92,076 impressions from December 2025 to December 2026, up 18% on the prior 12 months.
 - Meal System: a repeatable eating system built with Claude instead of a day-by-day meal plan: fixed breakfast, one batch-cooked dish for lunch and dinner (one cook, four boxes, two days), recipes measured in whole Tesco packs, and a shopping list linked to Tesco product pages. Saves about 4.5 hours a week of shopping trips (ordered online from the linked list instead of three store runs a week). Public version: meal.html
-- Gym Lead Lab (founder, 2026, ongoing): member acquisition for gyms, priced on results. Research (388-source competitor study, pricing study), waitlist site, pitch deck and gym map so far. Ongoing. https://gymleadlab.eu
+- Gym Lead Lab (independent project, 2026): a member-acquisition service for gyms, planned to be paid on results; no product or customers yet. Research (388-source competitor study, pricing study), waitlist site, pitch deck and gym map so far. https://gymleadlab.eu
 
 ## Education
 - MSc Marketing Management, Budapest Business University (BGE), to 2027.
