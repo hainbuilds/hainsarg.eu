@@ -95,7 +95,7 @@
    "alumniOf": [
     {
      "@type": "CollegeOrUniversity",
-     "name": "Budapest Business University (BGE)"
+     "name": "Budapest University of Economics and Business (BGE)"
     },
     {
      "@type": "CollegeOrUniversity",
@@ -286,7 +286,9 @@ footer .wrap{max-width:1240px;display:flex;gap:10px 28px;flex-wrap:wrap;justify-
 .light.last{border-radius:0 0 clamp(28px,4vw,56px) clamp(28px,4vw,56px);padding-top:0}
 .light .sub,.light .meta,.light .lbl,.light .step span,.light .shot figcaption{color:#4A5577}
 .light .card{background:#fff;border-color:#E4DCCD;box-shadow:0 12px 32px rgba(15,27,61,.07)}
-.light .card p,.light details ul{color:#2B3556}
+.light .card p,.light details ul,.light .card ul.plain{color:#2B3556}
+.li>div{display:flex;flex-direction:column;gap:12px}
+.num{padding-bottom:.1em}
 .light .num,.light summary,.light .step.res b,.light .go::after{color:#3557C9}
 .light .step.res{border-color:#3557C9}
 .light a{color:var(--bg)}
@@ -401,9 +403,9 @@ footer .wrap{max-width:1240px;display:flex;gap:10px 28px;flex-wrap:wrap;justify-
   <div class="wrap">
     <a class="brand sig" href="#" aria-label="Hain Särg, back to top">Hain Särg</a>
     <span class="links">
+      <a href="#build">Build</a>
       <a href="#lead">Lead</a>
       <a href="#sell">Sell</a>
-      <a href="#build">Build</a>
       <a href="#values">Values</a>
     </span>
     <a href="#contact" class="on">Contact</a>
@@ -419,10 +421,10 @@ footer .wrap{max-width:1240px;display:flex;gap:10px 28px;flex-wrap:wrap;justify-
       <li>B2B sales</li><li>B2C sales</li><li>Go-to-market</li><li>Recruiting</li><li>Team leadership</li><li>Operations</li><li>Lobbying</li><li>Building with AI</li>
     </ul>
     <div class="cta">
-      <a class="btn p" href="#lead">See my work</a>
+      <a class="btn p" href="#build">See my work</a>
       <a class="btn s" href="#contact">Get in touch</a>
     </div>
-    <p class="fine">From Estonia, based in Europe</p>
+    <p class="fine">From Estonia, based in Europe, open to roles abroad</p>
     <div class="ring3d" aria-label="Photos" style="--n:14">
       <div class="ring">
         <img src="img/powerup-generator.webp" alt="Hain Särg in a suit, smiling behind a PowerUP hydrogen generator" style="--i:0;object-position:50% 35%">
@@ -455,7 +457,7 @@ footer .wrap{max-width:1240px;display:flex;gap:10px 28px;flex-wrap:wrap;justify-
       </div></div>
       <div><p class="fine">Where I've lectured</p>
       <div class="logos mono">
-        <img loading="lazy" decoding="async" src="img/bueb-mono.png" alt="Budapest Business University (BGE)" style="height:50px">
+        <img loading="lazy" decoding="async" src="img/bueb-mono.png" alt="Budapest University of Economics and Business (BGE)" style="height:50px">
         <img loading="lazy" decoding="async" src="img/metu-mono.png" alt="Budapest Metropolitan University (METU)" style="height:52px">
         <img loading="lazy" decoding="async" src="img/kodolanyi-mono.png" alt="Kodolányi János University" style="height:46px">
       </div></div>
@@ -468,17 +470,73 @@ footer .wrap{max-width:1240px;display:flex;gap:10px 28px;flex-wrap:wrap;justify-
     <p class="kicker">In numbers</p>
     <div class="grid" style="margin-top:0">
       <div class="card"><div class="top"><span class="num">$519K</span><span class="lbl">team sales</span></div><h3>Three summers leading teams in Alaska</h3></div>
-      <div class="card"><div class="top"><span class="num">2×</span><span class="lbl">the company average</span></div><h3>First-year sellers on my teams earning the incentive trip</h3></div>
-      <div class="card"><div class="top"><span class="num">220+</span><span class="lbl">first interviews</span></div><h3>Campus recruiter since 2022</h3></div>
-      <div class="card"><div class="top"><span class="num">Top 10%</span><span class="lbl">of 1,035 sellers</span></div><h3>My own sales in 2024, after +102% the year before</h3></div>
+      <div class="card"><div class="top"><span class="num">~2×</span><span class="lbl">the company average</span></div><h3>First-year sellers on my teams earning the incentive trip</h3></div>
+      <div class="card"><div class="top"><span class="num">75</span><span class="lbl">B2B appointments booked</span></div><h3>27 software demos and 48 forestry consultations</h3></div>
+      <div class="card"><div class="top"><span class="num">Top 10%</span><span class="lbl">of 1,035 sellers</span></div><h3>$87,580 in personal retail sales in 12 weeks, 2024</h3></div>
+      <div class="card"><div class="top"><span class="num">220+</span><span class="lbl">first recruiting meetings</span></div><h3>Campus recruiter since 2022</h3></div>
+      <div class="card"><div class="top"><span class="num">8 years</span><span class="lbl">in sales</span></div><h3>Seven of them paid on commission</h3></div>
     </div>
   </div>
 </section>
 
-<section class="band" id="firsts" style="padding-top:0">
+<section class="band light first" id="build" style="border-radius:clamp(28px,4vw,56px)">
+  <div class="wrap">
+    <h2>I build the tools I wish I'd had</h2>
+    <p class="sub c">I'm a salesperson who builds with AI. These are real, small and still growing.</p>
+    <div class="grid">
+      <article class="card">
+        <figure class="pic"><img loading="lazy" decoding="async" src="img/site-home.webp" alt="The top of hainsarg.eu: 8 years of experience, 18-year-old energy"><figcaption>You're on it</figcaption></figure>
+        <h3>This website</h3>
+        <p>My portfolio, built with Claude: I decide what it says and how it should feel, and Claude writes the code.</p>
+        <ul class="plain">
+          <li><b>The problem:</b> a two-page CV can't show how I work.</li>
+          <li><b>What I learned:</b> AI builds fast, but it will also state things that aren't quite true. Checking every fact is my job.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <figure class="pic"><img loading="lazy" decoding="async" src="img/gll-home.webp" alt="Gym Lead Lab home page"><figcaption>gymleadlab.eu</figcaption></figure>
+        <h3>Gym Lead Lab</h3>
+        <p>An independent project on how gyms win members. I built a 388-source competitor study, a pricing study, an offer, a pitch deck and a waitlist site.</p>
+        <ul class="plain">
+          <li><b>The problem:</b> many gyms need more members, and I wanted to know what gets people through the door.</li>
+          <li><b>What I learned:</b> I pitched it to one gym chain. No deal: they needed money for new clubs, not members. Now I check what the buyer needs before I build the offer.</li>
+        </ul>
+        <p class="meta">Early stage: no customers or revenue yet</p>
+        <a class="go" href="https://gymleadlab.eu/en/">Visit gymleadlab.eu</a>
+      </article>
+      <article class="card full">
+        <div class="li">
+          <div>
+            <h3>LinkedIn Content Studio</h3>
+            <p>An AI system in Notion that I use every week. It reads my calendar, mail and work, turns real events into post ideas with sources, and drafts posts for my approval.</p>
+            <ul class="plain">
+              <li><b>The problem:</b> good stories from work get forgotten before I write them down.</li>
+              <li><b>What I learned:</b> AI needs limits as much as ideas. Private items are flagged and kept out, and nothing is posted without my yes.</li>
+            </ul>
+            <p class="meta">My profile had 92K impressions in 12 months, up 18%. That covers everything I posted, not only posts drafted with the studio.</p>
+          </div>
+          <figure class="shot"><img loading="lazy" decoding="async" src="img/linkedin-impressions.webp" alt="LinkedIn content performance chart: 92,076 impressions from December 2025 to December 2026, up 18% on the prior 365 days"><figcaption>My LinkedIn analytics, December 2025 to December 2026</figcaption></figure>
+        </div>
+      </article>
+      <article class="card full">
+        <div class="li">
+          <div>
+            <div class="top"><span class="num">~4.5 h</span><span class="lbl">a week back from store runs</span></div>
+            <h3>Meal System</h3>
+            <p>Not a meal plan: a system I can repeat. One batch-cooked dish, recipes in whole Tesco packs instead of grams, and a shopping list Claude can use to fill the basket.</p>
+            <a class="go" href="meal.html">See how it works</a>
+          </div>
+          <figure class="shot"><a href="meal.html"><img loading="lazy" decoding="async" src="img/meal-system.webp" alt="Meal System page: five batch recipes, each with calories and protein per box and a day total"></a><figcaption>Pick one dish, cook four boxes, eat it twice a day</figcaption></figure>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="firsts">
   <div class="wrap">
     <h2>Four times I went first</h2>
-    <p class="sub c">I love to experiment. In every business I've been part of, I've been the one who finds a new, creative way to solve the problem, takes the risk first, and shows the people after me what's possible.</p>
+    <p class="sub c">I love to experiment. Four times that meant trying something nobody around me had done yet, then showing the people after me what's possible.</p>
     <div class="grid firsts">
       <article class="card"><img class="fimg" src="img/one-on-one.webp" alt="Hain Särg going through a laptop with a student" loading="lazy" style="object-position:50% 40%"><p class="vn">01 · ESTONIA</p><h3>Recruiting from the company registry</h3><p>The first to use Estonia's company registry to find and recruit students. When I ran out of leads, I looked up students who already ran their own business, the ones most likely to do well on commission, and called them. I found three students that way.</p></article>
       <article class="card"><img class="fimg" src="img/budapest-parliament.webp" alt="Hain Särg with two colleagues in front of the Hungarian Parliament in Budapest" loading="lazy" style="object-position:50% 62%"><p class="vn">02 · HUNGARY</p><h3>Opening a new market</h3><p>Went to Hungary and opened a new market for student recruiting, paving the way for the recruiters after me.</p></article>
@@ -510,9 +568,9 @@ footer .wrap{max-width:1240px;display:flex;gap:10px 28px;flex-wrap:wrap;justify-
     <div class="grid">
       <article class="card">
         <figure class="pic"><img loading="lazy" decoding="async" src="img/swa-award.webp" alt="Hain Särg receiving his base's Top Team award on stage at a Southwestern Advantage event, 2023" style="aspect-ratio:4/3;object-position:50% 0%"><figcaption>Top Team award in my base, 2023</figcaption></figure>
-        <div class="top"><span class="num">2×</span><span class="lbl">the company average</span></div>
+        <div class="top"><span class="num">~2×</span><span class="lbl">the company average</span></div>
         <h3>Team leader in Alaska</h3>
-        <p>Twice as many of my first-year sellers earned the incentive trip.</p>
+        <p>My first-year sellers earned the incentive trip at about twice the company average.</p>
         <p class="meta">Southwestern Advantage · 3 summers · 2023–2025</p>
         <div class="strip" data-lb><img src="img/alaska-team-1.webp" alt="Hain Särg's first Alaska team, five people on a wooden bridge in front of snowy mountains" loading="lazy" style="object-position:50% 60%"><img src="img/alaska-team-2.webp" alt="Hain Särg's second Alaska team, seven people on a wooden boardwalk" loading="lazy" style="object-position:50% 55%"><img src="img/alaska-team-3.webp" alt="Hain Särg's third Alaska team, six people by a lake with mountains behind" loading="lazy" style="object-position:50% 72%"><img src="img/swa-regional-leader.webp" alt="Hain Särg holding his Regional Sales Leader of Alaska award" loading="lazy" style="object-position:50% 50%"><img src="img/swa-award-medal.webp" alt="Hain Särg with his Commitment Award and Growth medal at Southwestern Advantage" loading="lazy" style="object-position:50% 30%"><img src="img/swa-awards-night.webp" alt="Hain Särg holding his Commitment Award and other awards at a gala" loading="lazy" style="object-position:62% 50%"><img src="img/swa-seward.webp" alt="Hain Särg with his Alaska team at the SeaLife Center in Seward" loading="lazy" style="object-position:50% 50%"><img src="img/swa-anchorage.webp" alt="Hain Särg and his team with their book samples in Anchorage" loading="lazy" style="object-position:45% 60%"><img src="img/swa-badge-2025.webp" alt="Hain Särg holding his 2025 seller badge in Alaska" loading="lazy" style="object-position:35% 50%"></div>
         <details><summary>More</summary><ul>
@@ -533,12 +591,12 @@ footer .wrap{max-width:1240px;display:flex;gap:10px 28px;flex-wrap:wrap;justify-
       </article>
       <article class="card full">
         <figure class="pic"><img loading="lazy" decoding="async" src="img/recruiting-table.webp" alt="Hain Särg and a colleague at their recruiting table in a university hallway" style="aspect-ratio:16/9;object-position:50% 55%"><figcaption>Our recruiting table at the faculty</figcaption></figure>
-        <div class="top"><span class="num">220+</span><span class="lbl">first interviews</span></div>
+        <div class="top"><span class="num">220+</span><span class="lbl">first recruiting meetings</span></div>
         <h3>Campus recruiting</h3>
         <p class="meta">Estonia, Hungary and international · since 2022</p>
         <p>I walked into a university faculty unannounced, with no meeting booked, and made it work. Two weeks later I had my own recruiting table there.</p>
         <details><summary>More</summary><ul>
-          <li>About 60 follow-up and final interviews, in Estonian and English. 120 first interviews in the 2024/25 season alone.</li>
+          <li>About 60 follow-up meetings, in Estonian and English. 120 first meetings in the 2024/25 season alone.</li>
           <li>Full cycle: sourcing on campus and through referrals, interviews, closing and onboarding.</li>
         </ul></details>
               <div class="strip" data-lb><img src="img/swa-recruit-event.webp" alt="Hain Särg with a group at a Southwestern Advantage recruiting event" loading="lazy" style="object-position:50% 60%"><img src="img/tlu-event.webp" alt="Hain Särg with a colleague at an event at Tallinn University" loading="lazy" style="object-position:25% 50%"></div>
@@ -553,9 +611,60 @@ footer .wrap{max-width:1240px;display:flex;gap:10px 28px;flex-wrap:wrap;justify-
 <section class="band" id="sell">
   <div class="wrap">
     <h2>Four ways I sell</h2>
-    <p class="sub c">Face to face, to the public sector, on the phone and on stage.</p>
+    <p class="sub c">To companies and governments, on the phone, at the door and on stage.</p>
     <div class="group">
       <p class="vn">01</p>
+      <h3 class="gh">B2B and government</h3>
+      <p class="gs">Clinics, government organisations and a NATO order.</p>
+    </div>
+    <div class="grid">
+      <article class="card full">
+        <figure class="pic"><img loading="lazy" decoding="async" src="img/powerup-expo.webp" alt="Hain Särg presenting PowerUP to a visitor at an exhibition stand" style="object-position:50% 40%"><figcaption>At the PowerUP stand</figcaption></figure>
+        <h3>PowerUP Energy Technologies</h3>
+        <p>Hydrogen backup generators, sold to health clinics and government organisations. I was one of two salespeople.</p>
+        <ul class="plain">
+          <li>Helped secure an order from the NATO Energy Security Centre of Excellence. It was a team effort, and my part included meetings with government officials.</li>
+          <li>Represented the company at trade fairs in Estonia and Sweden, and on stage at TalTech.</li>
+        </ul>
+        <p class="meta">B2B sales and lobbying, Tallinn · 2022–2023</p>
+        <a class="proof" href="https://www.enseccoe.org/publications/executive-summary-of-the-field-experiment-conducted-by-nato-ensec-coe-in-the-summer-of-2023-utilizing-hydrogen-fuel-cell-technology-within-the-military-environment/">NATO's report on the 2023 field test</a>
+      </article>
+    </div>
+    <div class="group">
+      <p class="vn">02</p>
+      <h3 class="gh">75 B2B appointments</h3>
+      <p class="gs">Booked by cold call and email: 27 software demos, 48 forestry consultations.</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <span class="logo"><img loading="lazy" decoding="async" src="img/productinfo24-logo.svg" alt="Productinfo24"></span>
+        <div class="top"><span class="num">27</span><span class="lbl">software demos booked</span></div>
+        <h3>Productinfo24</h3>
+        <p class="meta">B2B software for food suppliers · 2021–2022</p>
+        <details><summary>More</summary><ul>
+          <li>Booked online demos with the founders for suppliers in Estonia, Lithuania and Finland, with 100+ personal follow-up emails.</li>
+          <li>In autumn 2022, worked through 114 qualified companies by phone, reaching the people who set prices.</li>
+        </ul></details>
+      </article>
+      <article class="card">
+        <span class="logo"><img loading="lazy" decoding="async" src="img/eesti-metsamajandajad-logo.png" alt="Eesti Metsamajandajate Selts" style="height:58px"></span>
+        <div class="top"><span class="num">48</span><span class="lbl">forestry consultations booked</span></div>
+        <h3>Eesti Metsamajandajate Selts</h3>
+        <p class="meta">Forest owners' association, 400+ members · 2022</p>
+        <details><summary>More</summary><ul>
+          <li>Cold-called private forest owners and booked free on-site walks with the association's forester.</li>
+          <li>Same-day confirmation for every booking, then an invitation to join after the visit.</li>
+          <li>The board paid a bonus on top of my hours for the volume I booked.</li>
+        </ul></details>
+      </article>
+    </div>
+    <div class="steps">
+      <div class="card step"><b>Call first</b><span>Find the person who owns the problem.</span></div>
+      <div class="card step"><b>Confirm the same hour</b><span>Time, place, who's coming.</span></div>
+      <div class="card step"><b>Follow up lightly</b><span>"Looks like you're busy :)", not the pitch again.</span></div>
+    </div>
+    <div class="group">
+      <p class="vn">03</p>
       <h3 class="gh">Direct sales</h3>
       <p class="gs">Door to door, face to face.</p>
     </div>
@@ -564,11 +673,11 @@ footer .wrap{max-width:1240px;display:flex;gap:10px 28px;flex-wrap:wrap;justify-
         <img loading="lazy" decoding="async" src="img/nublu-shield-badge.webp" alt="Hain Särg selling door to door in a face shield and red Nublu jacket, holding his G4S sales badge, June 2020" style="object-position:50% 50%">
         <div>
           <span class="logo"><img loading="lazy" decoding="async" src="img/g4s-logo.svg" alt="G4S"></span>
-          <div class="top"><span class="num">10.2</span><span class="lbl">sales a day at the doors</span></div>
+          <div class="top"><span class="num">10.2</span><span class="lbl">sales a day at the doors, October 2019</span></div>
           <h3>Nublu</h3>
           <p class="meta">G4S smoke alarms, sold through Southwestern Ventures · 2019–2020</p>
           <p>In total: 1,000+ sales and 5,254 demos in 1,712 hours.</p>
-          <p>COVID stopped my selling for a while. Then I went back to the doors, face shield on.</p>
+          <p>COVID stopped my selling for a while. Then I went back to the doors, face shield on. I also finished two school years in one that year.</p>
         </div>
       </article>
       <article class="card full wallcard bgwall">
@@ -577,6 +686,7 @@ footer .wrap{max-width:1240px;display:flex;gap:10px 28px;flex-wrap:wrap;justify-
             <span class="logo" style="display:inline-flex;margin-bottom:12px"><img loading="lazy" decoding="async" src="img/southwestern-advantage-logo.svg" alt="Southwestern Advantage" style="height:40px"></span>
             <div class="top"><span class="num">Top 10%</span><span class="lbl">of 1,035 sellers, 2024</span></div>
             <h3>Southwestern Advantage</h3>
+            <p>$87,580 in personal retail sales in 12 weeks.</p>
             <p class="meta">Door-to-door sales, US · 2022–2026</p>
           </div>
         </div>
@@ -607,53 +717,6 @@ footer .wrap{max-width:1240px;display:flex;gap:10px 28px;flex-wrap:wrap;justify-
       </article>
     </div>
     <div class="group">
-      <p class="vn">02</p>
-      <h3 class="gh">Government deals and lobbying</h3>
-      <p class="gs">Lobbying, government meetings and NATO.</p>
-    </div>
-    <div class="grid">
-      <article class="card full">
-        <figure class="pic"><img loading="lazy" decoding="async" src="img/powerup-expo.webp" alt="Hain Särg presenting PowerUP to a visitor at an exhibition stand" style="object-position:50% 40%"><figcaption>At the PowerUP stand</figcaption></figure>
-        <h3>PowerUP Energy Technologies</h3>
-        <p>Hydrogen backup generators. I lobbied and met government officials to make the case for backup power, and helped steer the NATO Energy Security Centre of Excellence order through.</p>
-        <p class="meta">B2B sales and lobbying, Tallinn · 2022–2023</p>
-        <a class="proof" href="https://www.enseccoe.org/publications/executive-summary-of-the-field-experiment-conducted-by-nato-ensec-coe-in-the-summer-of-2023-utilizing-hydrogen-fuel-cell-technology-within-the-military-environment/">NATO's report on the 2023 field test</a>
-      </article>
-    </div>
-    <div class="group">
-      <p class="vn">03</p>
-      <h3 class="gh">Booking meetings</h3>
-      <p class="gs">Cold calls and email: 75 meetings booked.</p>
-    </div>
-    <div class="grid">
-      <article class="card">
-        <span class="logo"><img loading="lazy" decoding="async" src="img/productinfo24-logo.svg" alt="Productinfo24"></span>
-        <div class="top"><span class="num">27</span><span class="lbl">software demos booked</span></div>
-        <h3>Productinfo24</h3>
-        <p class="meta">B2B software for food suppliers · 2021–2022</p>
-        <details><summary>More</summary><ul>
-          <li>Booked online demos with the founders for suppliers in Estonia, Lithuania and Finland, with 100+ personal follow-up emails.</li>
-          <li>In autumn 2022, worked through 114 qualified companies by phone, reaching the people who set prices.</li>
-        </ul></details>
-      </article>
-      <article class="card">
-        <span class="logo"><img loading="lazy" decoding="async" src="img/eesti-metsamajandajad-logo.png" alt="Eesti Metsamajandajate Selts" style="height:58px"></span>
-        <div class="top"><span class="num">48</span><span class="lbl">forest consultations booked</span></div>
-        <h3>Eesti Metsamajandajate Selts</h3>
-        <p class="meta">Forest owners' association, 400+ members · 2022</p>
-        <details><summary>More</summary><ul>
-          <li>Cold-called private forest owners and booked free on-site walks with the association's forester.</li>
-          <li>Same-day confirmation for every booking, then an invitation to join after the visit.</li>
-          <li>The board paid a bonus on top of my hours for the volume I booked.</li>
-        </ul></details>
-      </article>
-    </div>
-    <div class="steps">
-      <div class="card step"><b>Call first</b><span>Find the person who owns the problem.</span></div>
-      <div class="card step"><b>Confirm the same hour</b><span>Time, place, who's coming.</span></div>
-      <div class="card step"><b>Follow up lightly</b><span>"Looks like you're busy :)", not the pitch again.</span></div>
-    </div>
-    <div class="group">
       <p class="vn">04</p>
       <h3 class="gh">Presenting</h3>
       <p class="gs">On stage, at trade fairs and in lecture halls.</p>
@@ -670,7 +733,7 @@ footer .wrap{max-width:1240px;display:flex;gap:10px 28px;flex-wrap:wrap;justify-
       <article class="card">
         <figure class="pic"><img loading="lazy" decoding="async" src="img/lecture-goals.webp" alt="Hain Särg lecturing on goals at BGE" style="object-position:50% 40%"><figcaption>Lecturing at BGE</figcaption></figure>
         <h3>Teaching</h3>
-        <p>Guest lecturer at BGE on leadership and on marketing psychology.</p>
+        <p>Guest lecturer at BGE on success habits, leadership and marketing psychology.</p>
         <div class="strip" data-lb><img src="img/bge-flyer.webp" alt="Hain Särg holding the flyer for his talk at BGE" loading="lazy" style="object-position:62% 50%"><img src="img/presenting-room.webp" alt="Hain Särg presenting to a room" loading="lazy" style="object-position:45% 50%"></div>
         <p class="meta" style="margin-top:8px">Talks and lectures</p>
         <a class="proof" href="https://eulersconsulting.com/">More on eulersconsulting.com</a>
@@ -706,62 +769,15 @@ footer .wrap{max-width:1240px;display:flex;gap:10px 28px;flex-wrap:wrap;justify-
   </div>
 </section>
 
-<section class="band light first" id="build" style="border-radius:clamp(28px,4vw,56px)">
-  <div class="wrap">
-    <h2>I build the tools I wish I'd had</h2>
-    <p class="sub c">AI systems I use in my own work and life, and a research project on how gyms win members.</p>
-    <div class="grid">
-      <article class="card full">
-        <div class="li">
-          <div>
-            <div class="top"><span class="num">92K</span><span class="lbl">LinkedIn impressions in 12 months, up 18%</span></div>
-            <h3>LinkedIn Content Studio</h3>
-            <p>Scheduled AI research reads my calendar, mail and work, turns real events into post ideas with sources, and drafts posts for my approval. Private items are flagged and kept out.</p>
-            <p class="meta">AI system in Notion · I use it every week</p>
-          </div>
-          <figure class="shot"><img loading="lazy" decoding="async" src="img/linkedin-impressions.webp" alt="LinkedIn content performance chart: 92,076 impressions from December 2025 to December 2026, up 18% on the prior 365 days"><figcaption>My LinkedIn analytics, December 2025 to December 2026</figcaption></figure>
-        </div>
-      </article>
-      <article class="card full">
-        <figure class="shot"><a href="meal.html"><img loading="lazy" decoding="async" src="img/meal-system.webp" alt="Meal System page: five batch recipes, each with calories and protein per box and a day total"></a><figcaption>The lunch and dinner page: pick one dish, cook four boxes, eat it twice a day</figcaption></figure>
-        <div class="top"><span class="num">~4.5 h</span><span class="lbl">a week back: no 1.5-hour store runs, three times a week</span></div>
-        <h3>Meal System</h3>
-        <p>Not a meal plan: a system I can repeat. The same breakfast every day, one batch-cooked dish for lunch and dinner, recipes measured in whole Tesco packs instead of grams, and a shopping list where every item links to its Tesco page, so Claude can fill the basket for delivery.</p>
-        <p class="meta">Built with Claude · One cook, four boxes, two days</p>
-        <a class="go" href="meal.html">See how it works</a>
-      </article>
-      <article class="card full">
-        <figure class="pic"><img loading="lazy" decoding="async" src="img/gll-home.webp" alt="Gym Lead Lab home page"><figcaption>gymleadlab.eu</figcaption></figure>
-        <h3>Gym Lead Lab</h3>
-        <p>An independent project on how gyms win members, planned to be paid on results. Research, an offer and a waitlist site so far.</p>
-        <a class="go" href="https://gymleadlab.eu/en/">Visit gymleadlab.eu</a>
-      </article>
-    </div>
-  </div>
-</section>
-
 <section class="edu" aria-label="Study and writing">
   <div class="wrap">
     <p class="edu-k">Study</p>
     <ul>
-      <li><i><img loading="lazy" decoding="async" src="img/bueb-mono.png" alt="Budapest Business University (BGE)"></i><b>MSc Marketing Management</b><span>BGE, Budapest · to 2027</span></li>
+      <li><i><img loading="lazy" decoding="async" src="img/bueb-mono.png" alt="Budapest University of Economics and Business (BGE)"></i><b>MSc Marketing Management</b><span>BGE, Budapest · to 2027</span></li>
       <li><i><img loading="lazy" decoding="async" src="img/ebs-mono.svg" alt="Estonian Business School"></i><b>BSc, Estonian Business School</b><span>2020–2025</span></li>
       <li><i></i><b>Published paper on LinkedIn</b><span>with classmates · <a href="https://www.esd-conference.com/past-conferences">ESD Conference Proceedings, 2026</a></span></li>
       <li><i></i><b>Erasmus+ MicroSport 365</b><span>training course · Türkiye, 2026</span></li>
     </ul>
-  </div>
-</section>
-
-<section class="band hardband" id="hard" aria-label="Can I work hard?">
-  <div class="wrap">
-    <div class="hard">
-      <div class="hard-h"><b>Can I work hard?</b><span>One year, age 20</span></div>
-      <div class="hard-i"><img src="img/hard-top3.webp" alt="Hain Särg in a red Nublu jacket holding his sales badge" loading="lazy"><p><b>Top 3</b><span>on the Nublu team after 5 months</span></p></div>
-      <div class="hard-i"><i class="hard-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/><path d="M22 10v6"/></svg></i><p><b>2 in 1</b><span>school years done in one, while selling</span></p></div>
-      <div class="hard-i"><img src="img/hard-doors.webp" alt="Hain Särg selling door to door in a face shield, 2020" loading="lazy"><p><b>1,712 h</b><span>of selling in my own log</span></p></div>
-      <div class="hard-i"><img src="img/hard-gym.webp" alt="Hain Särg curling a barbell in the gym, July 2020" loading="lazy"><p><b>+7 kg</b><span>of muscle, gym 3–4× a week</span></p></div>
-      <p class="hard-a">Yes, I can.</p>
-    </div>
   </div>
 </section>
 
@@ -773,7 +789,7 @@ footer .wrap{max-width:1240px;display:flex;gap:10px 28px;flex-wrap:wrap;justify-
       <article class="card">
         <span class="vn">01</span>
         <h3>Speed</h3>
-        <p>Tell me what we're working towards, and I'll find my way there. Once I'm locked in on a mission, I want the problem solved fast.</p>
+        <p>Once I'm locked in on a mission, I want the problem solved fast.</p>
         <details><summary>The story</summary><p class="story">A first-year seller's car broke down in the middle of the summer. We went straight to repair shops, and after trying several, found one willing to look at it fast and tell us if it could be fixed. The next day the answer was no. That same day we bought a new car and had all the papers signed. It happened again the following summer, and I did the same. A seller's summer is short, and every day off the doors costs them.</p></details>
       </article>
       <article class="card">
@@ -786,15 +802,15 @@ footer .wrap{max-width:1240px;display:flex;gap:10px 28px;flex-wrap:wrap;justify-
         <span class="vn">03</span>
         <h3>Straight talk, with care</h3>
         <p>I'll tell you what I think, and I'll say it kindly. Give me the same: blunt feedback doesn't offend me, it helps me.</p>
-        <details><summary>The story</summary><p class="story">I grew up around people who said things straight, and it stuck. The hardest thing for me is a leader whose thinking I have to guess.</p></details>
+        <details><summary>The story</summary><p class="story">I grew up around people who said things straight, and it stuck. I do my best work with leaders who say what they think.</p></details>
       </article>
     </div>
     <div class="card nonneg">
       <img loading="lazy" decoding="async" src="img/gym-reading.webp" alt="Hain Särg reading a notebook in the gym" style="object-position:52% 40%">
       <div>
-        <span class="vn">THE ONE THING I WON'T TRADE</span>
+        <span class="vn">WHERE THE ENERGY COMES FROM</span>
         <h3>I exercise every day</h3>
-        <p>It's the one thing I won't give up for my career. Everything else is open to discussion, relocation included.</p>
+        <p>That's the secret behind the 18-year-old energy. Training keeps my head clear and my mood good, and I bring both to work. I'm open to relocating too: I'll find a gym there.</p>
         <div class="runs">
           <img src="img/run-budapest.webp" alt="Hain Särg running a race in Budapest" loading="lazy" style="object-position:50% 25%">
           <img src="img/run-medal.webp" alt="Hain Särg with a finisher's medal after a half marathon" loading="lazy" style="object-position:30% 40%">
@@ -805,9 +821,9 @@ footer .wrap{max-width:1240px;display:flex;gap:10px 28px;flex-wrap:wrap;justify-
     </div>
     <div class="grid" style="grid-template-columns:1fr">
       <div class="card">
-        <span class="vn">WHEN WE WON'T FIT</span>
-        <h3>Slow replies and unspoken feedback</h3>
-        <p>If a reply usually takes two days, or I'd have to guess what you really think, I'm not your person. It would frustrate us both.</p>
+        <span class="vn">WHERE I DO MY BEST WORK</span>
+        <h3>Clear, direct and hands-on</h3>
+        <p>I thrive in teams that communicate clearly, give direct feedback and take ownership of their work. You'll get the same from me.</p>
       </div>
     </div>
   </div>
@@ -817,18 +833,20 @@ footer .wrap{max-width:1240px;display:flex;gap:10px 28px;flex-wrap:wrap;justify-
   <div class="wrap">
     <h2>Life in photos</h2>
     <p class="sub c">Teams, stages, galas and the road between them.</p>
-    <div class="gallery" data-lb><img src="img/swa-award.webp" alt="Hain Särg receiving his base's Top Team award at Southwestern Advantage, 2023" loading="lazy" style="--a:0.974;object-position:50% 30%"><img src="img/alaska-team-2.webp" alt="Hain Särg's second Alaska team on a wooden boardwalk with mountains behind" loading="lazy" style="--a:0.750;object-position:50% 50%"><img src="img/swa-office-books.webp" alt="Hain Särg and two team members holding Southwestern Advantage books in an office" loading="lazy" style="--a:0.750;object-position:50% 50%"><img src="img/nublu-shield.webp" alt="Hain Särg in a face shield and red Nublu jacket, selling door to door in the rain, June 2020" loading="lazy" style="--a:0.752;object-position:50% 40%"><img src="img/swa-trip-harbour.webp" alt="Hain Särg with colleagues on a company trip by a harbour" loading="lazy" style="--a:0.750;object-position:82% 50%"><img src="img/sos-kevadkoputus.webp" alt="Hain Särg holding his SOS Children's Villages donation badge" loading="lazy" style="--a:0.750;object-position:55% 50%"><img src="img/swa-nashville.webp" alt="Hain Särg with colleagues at an evening event in Nashville" loading="lazy" style="--a:1.333;object-position:38% 50%"><img src="img/swa-stage.webp" alt="Hain Särg with colleagues in front of the Southwestern Advantage stage" loading="lazy" style="--a:1.333;object-position:44% 50%"><img src="img/swa-trip-evening.webp" alt="Hain Särg with colleagues on a company trip" loading="lazy" style="--a:0.750;object-position:60% 60%"><img src="img/swa-party-flag.webp" alt="Hain Särg holding a US flag with colleagues at a party" loading="lazy" style="--a:0.667;object-position:50% 30%"><img src="img/swa-year-two.webp" alt="Hain Särg's sales team in front of a storage unit full of book boxes" loading="lazy" style="--a:0.750;object-position:50% 70%"><img src="img/swa-team.webp" alt="Hain Särg with the first-year sellers he led" loading="lazy" style="--a:0.976;object-position:50% 40%"><img src="img/swa-photobooth.webp" alt="Hain Särg with colleagues in a photo booth at a Southwestern Advantage party" loading="lazy" style="--a:0.804;object-position:62% 40%"><img src="img/swa-gala-stage.webp" alt="Hain Särg with a group of colleagues at a gala" loading="lazy" style="--a:1.333;object-position:47% 60%"><img src="img/gym.webp" alt="Hain Särg lifting a barbell in the gym" loading="lazy" style="--a:0.751;object-position:50% 40%"><img src="img/office-view.webp" alt="Hain Särg with two colleagues by an office window" loading="lazy" style="--a:0.750;object-position:85% 50%"><img src="img/swa-backdrop.webp" alt="Hain Särg and his girlfriend at a Southwestern Advantage event" loading="lazy" style="--a:1.437;object-position:40% 50%" class=more><img src="img/gym-curl.webp" alt="Hain Särg laughing between sets in the gym" loading="lazy" style="--a:0.750;object-position:45% 40%" class=more><img src="img/one-on-one.webp" alt="Hain Särg going through a laptop with a student" loading="lazy" style="--a:1.501;object-position:62% 50%" class=more><img src="img/bueb-entrance.webp" alt="Hain Särg at the entrance of BUEB in Budapest" loading="lazy" style="--a:0.750;object-position:30% 50%" class=more><img src="img/swa-award-giving.webp" alt="Hain Särg handing a Commitment Award to a seller" loading="lazy" style="--a:0.667;object-position:65% 40%" class=more><img src="img/swa-gala-group.webp" alt="Hain Särg with the team at a Southwestern Advantage gala" loading="lazy" style="--a:1.502;object-position:47% 50%" class=more><img src="img/home-awards.webp" alt="Hain Särg in front of a shelf with his sales awards" loading="lazy" style="--a:0.750;object-position:28% 50%" class=more><img src="img/swa-rookie.webp" alt="Hain Särg as a rookie seller in front of the Southwestern headquarters" loading="lazy" style="--a:0.751;object-position:40% 40%" class=more><img src="img/swa-hq-solo.webp" alt="Hain Särg outside the Southwestern headquarters in Nashville" loading="lazy" style="--a:0.750;object-position:40% 50%" class=more><img src="img/swa-gala.webp" alt="Hain Särg with Southwestern Advantage colleagues at a company event" loading="lazy" style="--a:1.501;object-position:88% 50%" class=more><img src="img/gym-portrait.webp" alt="Hain Särg in training clothes in the gym" loading="lazy" style="--a:1.777;object-position:45% 30%" class=more><img src="img/swa-gala-4.webp" alt="Hain Särg with colleagues at a Southwestern Advantage gala" loading="lazy" style="--a:0.667;object-position:60% 50%" class=more><img src="img/nashville-night.webp" alt="Hain Särg with friends on a Nashville street at night" loading="lazy" style="--a:0.750;object-position:70% 50%" class=more><img src="img/lecture-goals.webp" alt="Hain Särg lecturing on goals at BGE" loading="lazy" style="--a:1.501;object-position:50% 50%" class=more><img src="img/powerup-expo.webp" alt="Hain Särg at the PowerUP exhibition stand" loading="lazy" style="--a:1.501;object-position:70% 50%" class=more></div>
-    <p class="c" style="margin-top:22px"><button class="btn s" id="galmore" type="button" style="color:var(--ink);cursor:pointer;font:inherit;font-weight:600">Show all 31 photos</button></p>
+    <div class="gallery" data-lb><img src="img/swa-award.webp" alt="Hain Särg receiving his base's Top Team award at Southwestern Advantage, 2023" loading="lazy" style="--a:0.974;object-position:50% 30%"><img src="img/alaska-team-2.webp" alt="Hain Särg's second Alaska team on a wooden boardwalk with mountains behind" loading="lazy" style="--a:0.750;object-position:50% 50%"><img src="img/swa-office-books.webp" alt="Hain Särg and two team members holding Southwestern Advantage books in an office" loading="lazy" style="--a:0.750;object-position:50% 50%"><img src="img/nublu-shield.webp" alt="Hain Särg in a face shield and red Nublu jacket, selling door to door in the rain, June 2020" loading="lazy" style="--a:0.752;object-position:50% 40%"><img src="img/swa-trip-harbour.webp" alt="Hain Särg with colleagues on a company trip by a harbour" loading="lazy" style="--a:0.750;object-position:82% 50%"><img src="img/sos-kevadkoputus.webp" alt="Hain Särg holding his SOS Children's Villages donation badge" loading="lazy" style="--a:0.750;object-position:55% 50%"><img src="img/swa-nashville.webp" alt="Hain Särg with colleagues at an evening event in Nashville" loading="lazy" style="--a:1.333;object-position:38% 50%"><img src="img/swa-stage.webp" alt="Hain Särg with colleagues in front of the Southwestern Advantage stage" loading="lazy" style="--a:1.333;object-position:44% 50%"><img src="img/swa-trip-evening.webp" alt="Hain Särg with colleagues on a company trip" loading="lazy" style="--a:0.750;object-position:60% 60%"><img src="img/swa-party-flag.webp" alt="Hain Särg holding a US flag with colleagues at a party" loading="lazy" style="--a:0.667;object-position:50% 30%"><img src="img/swa-year-two.webp" alt="Hain Särg's sales team in front of a storage unit full of book boxes" loading="lazy" style="--a:0.750;object-position:50% 70%"><img src="img/swa-team.webp" alt="Hain Särg with the first-year sellers he led" loading="lazy" style="--a:0.976;object-position:50% 40%"><img src="img/swa-photobooth.webp" alt="Hain Särg with colleagues in a photo booth at a Southwestern Advantage party" loading="lazy" style="--a:0.804;object-position:62% 40%"><img src="img/swa-gala-stage.webp" alt="Hain Särg with a group of colleagues at a gala" loading="lazy" style="--a:1.333;object-position:47% 60%"><img src="img/gym.webp" alt="Hain Särg lifting a barbell in the gym" loading="lazy" style="--a:0.751;object-position:50% 40%"><img src="img/office-view.webp" alt="Hain Särg with two colleagues by an office window" loading="lazy" style="--a:0.750;object-position:85% 50%"><img src="img/swa-backdrop.webp" alt="Hain Särg and his girlfriend at a Southwestern Advantage event" loading="lazy" style="--a:1.437;object-position:40% 50%" class=more><img src="img/gym-curl.webp" alt="Hain Särg laughing between sets in the gym" loading="lazy" style="--a:0.750;object-position:45% 40%" class=more><img src="img/one-on-one.webp" alt="Hain Särg going through a laptop with a student" loading="lazy" style="--a:1.501;object-position:62% 50%" class=more><img src="img/bueb-entrance.webp" alt="Hain Särg at the entrance of BUEB in Budapest" loading="lazy" style="--a:0.750;object-position:30% 50%" class=more><img src="img/swa-award-giving.webp" alt="Hain Särg handing a Commitment Award to a seller" loading="lazy" style="--a:0.667;object-position:65% 40%" class=more><img src="img/swa-gala-group.webp" alt="Hain Särg with the team at a Southwestern Advantage gala" loading="lazy" style="--a:1.502;object-position:47% 50%" class=more><img src="img/swa-rookie.webp" alt="Hain Särg as a rookie seller in front of the Southwestern headquarters" loading="lazy" style="--a:0.751;object-position:40% 40%" class=more><img src="img/swa-hq-solo.webp" alt="Hain Särg outside the Southwestern headquarters in Nashville" loading="lazy" style="--a:0.750;object-position:40% 50%" class=more><img src="img/swa-gala.webp" alt="Hain Särg with Southwestern Advantage colleagues at a company event" loading="lazy" style="--a:1.501;object-position:88% 50%" class=more><img src="img/gym-portrait.webp" alt="Hain Särg in training clothes in the gym" loading="lazy" style="--a:1.777;object-position:45% 30%" class=more><img src="img/swa-gala-4.webp" alt="Hain Särg with colleagues at a Southwestern Advantage gala" loading="lazy" style="--a:0.667;object-position:60% 50%" class=more><img src="img/nashville-night.webp" alt="Hain Särg with friends on a Nashville street at night" loading="lazy" style="--a:0.750;object-position:70% 50%" class=more><img src="img/lecture-goals.webp" alt="Hain Särg lecturing on goals at BGE" loading="lazy" style="--a:1.501;object-position:50% 50%" class=more><img src="img/powerup-expo.webp" alt="Hain Särg at the PowerUP exhibition stand" loading="lazy" style="--a:1.501;object-position:70% 50%" class=more></div>
+    <p class="c" style="margin-top:22px"><button class="btn s" id="galmore" type="button" style="color:var(--ink);cursor:pointer;font:inherit;font-weight:600">Show all 30 photos</button></p>
   </div>
 </section>
 
 <section class="band contact c" id="contact">
   <div class="wrap">
-    <h2>Need the manpower?<span>Get in touch.</span></h2>
-    <p class="sub">A new market, a new channel or a new AI tool: if I can see a way to help, I will.</p>
+    <h2>Curious if I'd fit?<span>Let's find out.</span></h2>
+    <p class="sub">I'm looking for meaningful work with an ambitious international team. Sales is where I come from. Leadership, operations, growth, product and commercial strategy are all open. Tell me what you're building.</p>
     <div class="cta">
       <a class="btn p" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2iPp1fPHte90Xb-Nz9QLS_embHkGckCNi7suOZLlF20Fsg_YhO8lh2vAaoGCkLjhE0U7kTKeIC" target="_blank" rel="noopener">Book a 15-min call</a>
       <a class="btn s" href="https://www.linkedin.com/in/hain-s%C3%A4rg/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+      <a class="btn s" href="mailto:hain.sarg@gmail.com">Email me</a>
+      <a class="btn s" href="Hain_Sarg_CV.pdf" download>Download my CV (PDF)</a>
     </div>
     <p class="signoff" aria-label="Signed, Hain Särg">Hain Särg</p>
   </div>
